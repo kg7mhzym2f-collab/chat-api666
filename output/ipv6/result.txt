@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-29 13:26:27,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-30 03:22:01,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -1017,6 +1017,8 @@ Real Housewives Vault,https://d4whmvwm0rdvi.cloudfront.net/10007/99951243/hls/ma
 Outdoor Channel,https://ott.udptv.xyz/stream/udptvus/outdoorchannel/master.m3u8?u=cocked&p=dd0abb52723d22acc0f97fe0336480feaa88a37ecda55a138a8d5e0ee14b0664
 Outdoor Channel,https://d1sirew68g1yhb.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OutdoorChannel/455.m3u8
 Outdoor Channel,https://d3ehdya3kqqd52.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OutdoorChannelV2/455.m3u8
+Outdoor Channel,https://jmp2.uk/stvp-AUBA40000076T
+Outdoor Channel,https://jmp2.uk/stvp-NZBC17000103M
 Outside TV,https://jmp2.uk/CAAJ2700030ON
 Outside TV,https://jmp2.uk/USAJ3504707A
 Outside TV,https://jmp2.uk/sam-CAAJ2700030ON.m3u8
@@ -1027,6 +1029,7 @@ Outside TV,https://jmp2.uk/stvp-USAJ3504707A
 American Idol,https://jmp2.uk/GBBC2300001X5
 American Idol,https://jmp2.uk/sam-GBBC2300001X5.m3u8
 American Idol,https://jmp2.uk/stvp-GBBC2300001X5
+American Idol,https://jmp2.uk/stvp-IE200011ZQ
 MTV HD,https://maldivesn.net/hilaytv/mtvplus
 MTV HD,https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_MTVHD/JCHLS/index.m3u8
 MTV HD,https://hilay.tv/l/mtvplus
@@ -1080,12 +1083,15 @@ Vevo Country,https://ott.udptv.xyz/stream/udptv/vevocountry/master.m3u8?u=cocked
 Vevo Country,https://jmp2.uk/rok-1db9c603bb4e5d87b015f9963da1093e.m3u8
 Vevo Country,https://jmp2.uk/stvp-CABC52000165E
 Vevo Country,https://jmp2.uk/stvp-USBC3600001RQ
+Vevo Country,https://jmp2.uk/stvp-AU1400004PK
 Vevo 2K,https://jmp2.uk/USBB4400015F5
 Vevo 2K,https://jmp2.uk/sam-USBB4400015F5.m3u8
 Vevo 2K,https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8
 Vevo 2K,https://ott.udptv.xyz/stream/udptv/vevo2k/master.m3u8?u=cocked&p=dd0abb52723d22acc0f97fe0336480feaa88a37ecda55a138a8d5e0ee14b0664
 Vevo 2K,https://jmp2.uk/rok-94759dbd58a65682bcc573932f725f46.m3u8
 Vevo 2K,https://jmp2.uk/stvp-USBB4400015F5
+Vevo 2K,https://jmp2.uk/stvp-AU1200022K4
+Vevo 2K,https://jmp2.uk/stvp-NZ12000070N
 E 24,https://maldivesn.net/hilaytv/e24
 E 24,https://hilay.tv/l/e24
 M+ HD,https://maldivesn.net/hilaytv/mplus

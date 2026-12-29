@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/kg7mhzym2f-collab/chat-api666/refs/heads/master/output/epg/epg.gz"
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="🕘️更新时间",2026-12-29 13:26:27
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="🕘️更新时间",2026-12-30 03:22:01
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="📺央视频道",CCTV-1
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -2019,6 +2019,10 @@ https://ott.udptv.xyz/stream/udptvus/outdoorchannel/master.m3u8?u=cocked&p=dd0ab
 https://d1sirew68g1yhb.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OutdoorChannel/455.m3u8
 #EXTINF:-1 tvg-name="Outdoor Channel" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Outdoor Channel.png" group-title="📡国际频道",Outdoor Channel
 https://d3ehdya3kqqd52.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OutdoorChannelV2/455.m3u8
+#EXTINF:-1 tvg-name="Outdoor Channel" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Outdoor Channel.png" group-title="📡国际频道",Outdoor Channel
+https://jmp2.uk/stvp-AUBA40000076T
+#EXTINF:-1 tvg-name="Outdoor Channel" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Outdoor Channel.png" group-title="📡国际频道",Outdoor Channel
+https://jmp2.uk/stvp-NZBC17000103M
 #EXTINF:-1 tvg-name="Outside TV" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Outside TV.png" group-title="📡国际频道",Outside TV
 https://jmp2.uk/CAAJ2700030ON
 #EXTINF:-1 tvg-name="Outside TV" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Outside TV.png" group-title="📡国际频道",Outside TV
@@ -2039,6 +2043,8 @@ https://jmp2.uk/GBBC2300001X5
 https://jmp2.uk/sam-GBBC2300001X5.m3u8
 #EXTINF:-1 tvg-name="American Idol" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/American Idol.png" group-title="📡国际频道",American Idol
 https://jmp2.uk/stvp-GBBC2300001X5
+#EXTINF:-1 tvg-name="American Idol" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/American Idol.png" group-title="📡国际频道",American Idol
+https://jmp2.uk/stvp-IE200011ZQ
 #EXTINF:-1 tvg-name="MTV HD" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/MTV HD.png" group-title="📡国际频道",MTV HD
 https://maldivesn.net/hilaytv/mtvplus
 #EXTINF:-1 tvg-name="MTV HD" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/MTV HD.png" group-title="📡国际频道",MTV HD
@@ -2145,6 +2151,8 @@ https://jmp2.uk/rok-1db9c603bb4e5d87b015f9963da1093e.m3u8
 https://jmp2.uk/stvp-CABC52000165E
 #EXTINF:-1 tvg-name="Vevo Country" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Vevo Country.png" group-title="📡国际频道",Vevo Country
 https://jmp2.uk/stvp-USBC3600001RQ
+#EXTINF:-1 tvg-name="Vevo Country" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Vevo Country.png" group-title="📡国际频道",Vevo Country
+https://jmp2.uk/stvp-AU1400004PK
 #EXTINF:-1 tvg-name="Vevo 2K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Vevo 2K.png" group-title="📡国际频道",Vevo 2K
 https://jmp2.uk/USBB4400015F5
 #EXTINF:-1 tvg-name="Vevo 2K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Vevo 2K.png" group-title="📡国际频道",Vevo 2K
@@ -2157,6 +2165,10 @@ https://ott.udptv.xyz/stream/udptv/vevo2k/master.m3u8?u=cocked&p=dd0abb52723d22a
 https://jmp2.uk/rok-94759dbd58a65682bcc573932f725f46.m3u8
 #EXTINF:-1 tvg-name="Vevo 2K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Vevo 2K.png" group-title="📡国际频道",Vevo 2K
 https://jmp2.uk/stvp-USBB4400015F5
+#EXTINF:-1 tvg-name="Vevo 2K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Vevo 2K.png" group-title="📡国际频道",Vevo 2K
+https://jmp2.uk/stvp-AU1200022K4
+#EXTINF:-1 tvg-name="Vevo 2K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/Vevo 2K.png" group-title="📡国际频道",Vevo 2K
+https://jmp2.uk/stvp-NZ12000070N
 #EXTINF:-1 tvg-name="E 24" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/E 24.png" group-title="📡国际频道",E 24
 https://maldivesn.net/hilaytv/e24
 #EXTINF:-1 tvg-name="E 24" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/E 24.png" group-title="📡国际频道",E 24
